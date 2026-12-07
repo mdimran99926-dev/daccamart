@@ -1,0 +1,6 @@
+{
+  "name": "DaccaMart",
+  "description": "Tailored menswear and everyday lifestyle apparel from Dhaka — casual solid shirts, signature stripe editions, piqué polos, and heavyweight fleece with nationwide Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
